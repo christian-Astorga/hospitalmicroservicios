@@ -4,7 +4,10 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/pom.xml" />
+        <option value="$PROJECT_DIR$/Fullstack2026-Hospital-MSVCs-main/pom.xml" />
+        <option value="$PROJECT_DIR$/Fullstack2026-Hospital-MSVCs-main/msvc-pacientes/pom.xml" />
+        <option value="$PROJECT_DIR$/Fullstack2026-Hospital-MSVCs-main/msvc-medicos/pom.xml" />
+        <option value="$PROJECT_DIR$/Fullstack2026-Hospital-MSVCs-main/msvc-atenciones/pom.xml" />
       </list>
     </option>
   </component>
